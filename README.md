@@ -45,6 +45,10 @@ If you had this snippet active before version 1.1.0 and product reviews stopped 
 UPDATE wp_posts SET comment_status='open' WHERE post_type='product';
 ```
 
+## Limitations
+
+- **No automatic cleanup on deactivation**: Code Snippets plugin does not support `register_deactivation_hook()`. This means when you deactivate the snippet, `comment_status` in database remains unchanged. To restore comments, you need to manually update the database or convert this snippet to a full WP plugin.
+
 ## Technical Details
 
 ### Functions

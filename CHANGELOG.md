@@ -12,13 +12,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Functions `close_frontend` and `hide_existing` now accept `$post_id` parameter for post type checking
 
 ### Fixed
-- Fixed issue where WooCommerce product reviews/ratings were blocked along with regular comments
+- Fixed issue where Woo product reviews/ratings were blocked along with regular comments
 
 ## [1.0.0] - 2025-10-30
 
 ### Added
 - Block direct URL access to comments management page (edit-comments.php)
-- Remove comments metabox from WordPress dashboard
+- Remove comments metabox from WP dashboard
 - Disable comments and trackbacks support for all post types
 - Close comments on frontend for all content
 - Hide existing comments from display
